@@ -1,6 +1,6 @@
 # Ex.No: 9  Implementation of RollarBall Design using Reinforcement Learning 
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE: 24/11/2026                                                                         
+### REGISTER NUMBER : 212225240054
 ### AIM: 
 To write a program to design RollerBall and train the Rollerbal by Reinforcement learning  in Unity 
 ### Installation Required 
@@ -49,7 +49,7 @@ tensorboard --logdir results
 16 Get the results by running the localhost on specific port ( shown in tensorboard)
 ```  
 ### Program:
-```
+```cs
 1. File : RollerAgent.cs 
 
 using UnityEngine;
@@ -157,7 +157,9 @@ behaviors:
     max_steps: 500000
     time_horizon: 64
     summary_freq: 10000
+```
 ### Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/633f09da-8fb3-4e82-88db-08ab93fb3ae3" />
 
 
 
