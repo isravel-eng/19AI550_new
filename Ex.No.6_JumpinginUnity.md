@@ -1,6 +1,6 @@
 # Ex.No: 6  Implementation of Jumping  behaviour- Unity
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE: 10-12-2026                                                                       
+### REGISTER NUMBER : 212225240054 
 ### AIM: 
 To write a program to simulate the process of jumping in Unity.
 ### Algorithm:
@@ -20,8 +20,7 @@ Press Play
 Press Spacebar to jump
 Your cube should only jump when touching the ground
 ```
-###
-**Program **
+### **Program **
 ```
 using UnityEngine;
 
@@ -53,6 +52,7 @@ public class PlayerJump : MonoBehaviour
 
 
 
+<img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/b188374f-4638-4f43-8b24-f8bc1bdb1020" />
 
 
 
